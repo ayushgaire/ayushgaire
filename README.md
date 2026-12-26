@@ -1,26 +1,37 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Ayush Gaire. I build web apps for real people with real problems." src="assets/header-light.svg" width="100%">
+  <img alt="Ayush Gaire. Three small islands joined by a dotted route: Nepal, where I grew up; Kagoshima, Japan, where I studied; Marshall, Minnesota, where I am now." src="assets/header-light.svg" width="100%">
 </picture>
 
-<br>
+<p align="center">नमस्ते &nbsp;·&nbsp; こんにちは &nbsp;·&nbsp; Hello</p>
 
-I'm a computer science student at Southwest Minnesota State University and a co-founder of Codyza, a developer community. I also work as a software engineer intern at the YMCA in Marshall, where I build web pages and internal tools and turn slow manual work into something automatic.
+I'm Ayush. I grew up in Nepal, spent about four years in Kagoshima studying agriculture at a Japanese high school, and now study computer science at Southwest Minnesota State University (expected May 2028).
 
-Most of what I make is for people outside tech: a restaurant that needs a menu its guests can read, travelers planning a trip, families checking flood alerts.
+### What I'm doing now
 
-### Things I've worked on
+- **Codyza:** I founded this volunteer tech learning community in May 2026. It has 98 members across four teams and has logged 660+ volunteer hours.
+- **YMCA, Marshall:** website and marketing intern since October 2026. I keep the public site's programs, jobs and events current.
+- **American Red Cross:** information and planning volunteer for disaster response in southwest Minnesota.
+- **Next:** looking for a software engineering internship for summer 2027, open to relocating anywhere in the US.
+
+### Things I've built
 
 | Project | What it is | My part |
 | --- | --- | --- |
-| [Nepal Disaster](https://www.nepaldisaster.com/) | Disaster information for Nepal with live data, flood alerts and a bilingual interface | Helped shape the live data pipeline, the flood alerts and the bilingual interface |
-| [Namaste Kalika](https://www.namastekalika.com/) | Website for an Indian restaurant with two branches in Japan, in Japanese and English | Design, build and upkeep |
-| [NepalBuddy](https://nepalbuddy.com/) | A trip guide for Nepal: treks, temples, stays, permits and routes in one place | Building it ([code](https://github.com/ayushgaire/nepalbuddy)) |
+| [NepalDisaster.com](https://www.nepaldisaster.com/) | Flood and emergency information for Nepal | Contributor on Prashant Subedi's team: product decisions, testing, live data and alert review, docs |
+| [Namaste Kalika & Bhawana](https://www.namastekalika.com/) | Bilingual restaurant platform for two locations in Japan | All of it, on my own: menus, admin with row-level security, a QR flow for the daily curry, both languages |
+| [NepalBuddy.com](https://nepalbuddy.com/) | Nepal travel planner with 122 places and 47 journeys on a map | Primary developer with a small Codyza team, 201 of 219 commits |
+| [FORESIGHT](https://devpost.com/software/foresight-4dwhsb) | Workforce risk tool built in 24 hours | One of four; 3rd place at Southwest MN Hacks 2026 |
+
+### A little more
+
+- I passed the JLPT N3 in Japanese.
+- I won first place in canoeing at the prefectural level in Kagoshima. That's me on the bay in the picture.
 
 ### What I use
 
-TypeScript, JavaScript, React and Next.js on the front end. Supabase and PostgreSQL for data. HTML and CSS when plain is enough.
+React, Next.js, TypeScript and Node.js for the web. Supabase and PostgreSQL for data. I also write Python, Java, C and C++.
 
 ### Say hello
 
-I'm open to internships and co-op roles. Email me at [ayush.gaire@my.smsu.edu](mailto:ayush.gaire@my.smsu.edu) or see more of my work at [ayushgaire.com](https://ayushgaire.com/).
+Email me at [aayushgairay143@gmail.com](mailto:aayushgairay143@gmail.com), find me on [LinkedIn](https://www.linkedin.com/in/ayush-gaire-131612345/), or see the full story at [ayushgaire.com](https://www.ayushgaire.com/).
