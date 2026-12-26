@@ -1,45 +1,97 @@
-<a href="https://www.ayushgaire.com/"><img src="assets/hero.svg" width="100%" alt="A rendered terrain model that turns from the snowy Himalaya with rice terraces and a stupa (Nepal, where I grew up), into Sakurajima and Kagoshima Bay with a torii gate and a canoe (Japan, where I studied from 2020 to 2024), into Minnesota prairie with a red barn, a silo and wind turbines (where I am now). Ayush Gaire: full-stack developer and computer science student, founder of Codyza, website intern at the YMCA. Southwest Minnesota State University, B.S. Computer Science, May 2028. Open to a Summer 2027 software internship."></a>
+<img src="assets/terrain-exhibit.jpg" width="100%" alt="Three miniature landscapes on navy plinths: the Nepal Himalayas, Sakurajima and Kagoshima Bay, and Minnesota farmland with a red barn.">
 
-<p align="center">नमस्ते &nbsp;·&nbsp; こんにちは &nbsp;·&nbsp; Hello</p>
+<table>
+  <tr>
+    <td align="center" width="33%"><b>Nepal</b><br><sub>Grew up</sub></td>
+    <td align="center" width="33%"><b>Kagoshima, Japan</b><br><sub>High school</sub></td>
+    <td align="center" width="33%"><b>Minnesota</b><br><sub>College and work</sub></td>
+  </tr>
+</table>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/h-now-dark.svg">
-  <img src="assets/h-now-light.svg" width="100%" alt="01. Now. What I'm working on, December 2026.">
-</picture>
+# Ayush Gaire
 
-<img src="assets/now.svg" width="100%" alt="Codyza: founder since May 2026, a volunteer tech learning community with a 90-day project and bounty program; 98 members, 660+ volunteer hours, 17 certificates. YMCA: website and marketing intern since October 2026, keeping the public site's programs, job postings and events current in Marshall, MN. American Red Cross: information and planning volunteer since May 2026, disaster response information, planning and preparedness in southwest Minnesota.">
+**Full-stack developer and computer science student.** I build web tools for travelers, local businesses, and volunteer teams.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/h-work-dark.svg">
-  <img src="assets/h-work-light.svg" width="100%" alt="02. Selected work. Each card says which part was mine.">
-</picture>
+Southwest Minnesota State University · B.S. Computer Science, May 2028
 
-<p>
-  <a href="https://www.nepaldisaster.com/"><img src="assets/work-nepaldisaster.svg" width="49%" alt="NepalDisaster.com. Team contributor. Flood and emergency information for Nepal. On Prashant Subedi's team: product decisions, testing, live data and alert review, and the docs."></a>
-  <a href="https://www.namastekalika.com/"><img src="assets/work-namaste.svg" width="49%" alt="Namaste Kalika and Bhawana. Solo, 100 percent. Bilingual restaurant platform for two locations in Japan: menus, an admin with row-level security, a QR flow for the daily curry, and both languages."></a>
-</p>
-<p>
-  <a href="https://nepalbuddy.com/"><img src="assets/work-nepalbuddy.svg" width="49%" alt="NepalBuddy.com. Primary developer, 201 of 219 commits. A Nepal travel planner with 122 places and 47 multi-day journeys on a map and a trip-length filter, built with a small Codyza team."></a>
-  <a href="https://devpost.com/software/foresight-4dwhsb"><img src="assets/work-foresight.svg" width="49%" alt="FORESIGHT. Team of four, 3rd place. A workforce risk tool built in 24 hours at Southwest MN Hacks 2026."></a>
-</p>
+**Open to Summer 2027 software engineering internships.**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/h-more-dark.svg">
-  <img src="assets/h-more-light.svg" width="100%" alt="03. Beyond code. A few things about me.">
-</picture>
+[Selected work](#selected-work) · [What I'm doing now](#what-im-doing-now) · [Project links](#project-links) · [Contact](#lets-talk) · [Portfolio ↗](https://www.ayushgaire.com/)
 
-<img src="assets/more.svg" width="100%" alt="JLPT N3 in Japanese. First place in canoeing at the prefectural level in Kagoshima, and I raced at national events in Japan. Three countries: grew up in Nepal, went to high school in Japan, now study in the US.">
+---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/h-hello-dark.svg">
-  <img src="assets/h-hello-light.svg" width="100%" alt="04. Say hello. Email is the fastest way to reach me.">
-</picture>
+## Selected work
 
-<p align="center">
-  <a href="mailto:aayushgairay143@gmail.com">aayushgairay143@gmail.com</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/ayush-gaire-131612345/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://www.ayushgaire.com/">ayushgaire.com</a> &nbsp;·&nbsp;
-  <a href="https://codyza.com">codyza.com</a>
-</p>
+What each project does and what I contributed.
 
-<p align="center"><sub>The pictures on this page are rendered 3D models. React, Next.js, TypeScript, Node.js, Supabase and PostgreSQL are what I build with most.</sub></p>
+### 1. NepalBuddy
+
+<sub>LEAD PROJECT · PRIMARY DEVELOPER · TRAVEL PLANNING</sub>
+
+A trip planner that helps travelers discover places in Nepal and find multi-day itineraries that fit their time.
+
+**My part:** I led development with a small Codyza team, working on the map and itinerary discovery.
+
+How travelers plan a trip:
+
+1. Explore places on the map
+2. Filter by available days
+3. Pick a multi-day itinerary
+
+[Live site ↗](https://nepalbuddy.com/) · [GitHub repository ↗](https://github.com/ayushgaire/nepalbuddy)
+
+### 2. Namaste Kalika
+
+<sub>SOLO DEVELOPER · RESTAURANT WEBSITE</sub>
+
+A bilingual Japanese and English website for a restaurant with two locations in Japan.
+
+**My part:** I built it on my own: the menus, an admin area secured with row-level access policies, and a QR workflow for the daily curry.
+
+[Live website ↗](https://www.namastekalika.com/)
+
+### 3. Know Your Finance
+
+<sub>TEAM PROJECT · PERSONAL FINANCE</sub>
+
+A team-built personal finance app for working with bank statement data.
+
+**My part:** transaction filters, CSV import preview and export, and email verification.
+
+[My GitHub fork ↗](https://github.com/ayushgaire/KnowYourFinance) <sub>(fork)</sub>
+
+---
+
+## What I'm doing now
+
+- **[Codyza](https://codyza.com/), founder.** I run a volunteer tech community where members learn by building projects and taking on bounties.
+- **Marshall Area YMCA, website and marketing intern.** I keep public program information, job postings, and events up to date.
+- **American Red Cross, information and planning volunteer.** I support disaster response information and preparedness in southwest Minnesota.
+
+## Tools I build with
+
+- **Interfaces:** React, Next.js, TypeScript
+- **Backend and data:** Node.js, Supabase, PostgreSQL
+- **Team projects:** Spring Boot, Java, Docker
+
+---
+
+## Project links
+
+1. [NepalBuddy](https://github.com/ayushgaire/nepalbuddy): source code for the travel planner. TypeScript.
+2. [Namaste Kalika](https://www.namastekalika.com/): live bilingual restaurant website for two locations in Japan.
+3. [Know Your Finance (fork)](https://github.com/ayushgaire/KnowYourFinance): my fork of the team's personal finance app. Java and React.
+
+[All repositories ↗](https://github.com/ayushgaire?tab=repositories)
+
+## Outside the editor
+
+I grew up in Nepal and went to high school in Japan before moving to Minnesota for college. In Kagoshima, I won first place at the prefectural level in canoeing and raced at national events. I also earned JLPT N3.
+
+---
+
+## Let's talk
+
+Open to Summer 2027 software engineering internships.
+
+[Email](mailto:aayushgairay143@gmail.com) · [LinkedIn ↗](https://www.linkedin.com/in/ayush-gaire-131612345/) · [Portfolio ↗](https://www.ayushgaire.com/)
