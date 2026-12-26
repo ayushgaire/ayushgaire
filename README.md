@@ -1,6 +1,6 @@
 <img src="assets/terrain-exhibit.jpg" width="100%" alt="Three miniature landscapes on navy plinths: the Nepal Himalayas, Sakurajima and Kagoshima Bay, and Minnesota farmland with a red barn.">
 
-<table>
+<table width="100%">
   <tr>
     <td align="center" width="33%"><b>Nepal</b><br><sub>Grew up</sub></td>
     <td align="center" width="33%"><b>Kagoshima, Japan</b><br><sub>High school</sub></td>
