@@ -40,7 +40,7 @@ Computer science student at Southwest Minnesota State University (B.S. expected 
 
 ## Now
 
-- **Codyza**, founder, May 2026 to now. A volunteer tech learning community with 98 members, a five-person board, and a 90-day project and bounty program. NepalBuddy's team comes from here. [codyza.com](https://codyza.com)
+- **Codyza**, founder, May 2026 to now. A volunteer tech community: its site lists 99 builders and 83 shipped projects as of December 2026, run through a 90-day project and bounty program. NepalBuddy's team comes from here. [codyza.com](https://codyza.com)
 - **Marshall Area YMCA**, website and marketing intern, October 2026 to now. I keep the public site's programs, job postings and events current.
 - **American Red Cross**, information and planning volunteer in southwest Minnesota, May 2026 to now.
 
