@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Ayush Gaire</title>
+  <desc id="desc">A small desk drawn in soft 3D with a laptop, a stack of books, a coffee mug and a plant. Text reads: Ayush Gaire. I build web apps for real people with real problems.</desc>
+  <rect width="1200" height="360" rx="18" fill="#1E1D1B"/>
+  <g font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" fill="#ECE7DE">
+    <text x="64" y="150" font-size="60" letter-spacing="-0.5">Ayush Gaire</text>
+  </g>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="66" y="200" font-size="22" fill="#ECE7DE">I build web apps for real people with real problems.</text>
+    <text x="66" y="238" font-size="17" fill="#A49D92">Computer science student · Co-founder of Codyza · Marshall, Minnesota</text>
+  </g>
+  <g>
+    <polygon points="905.0,146.0 1107.6,263.0 948.3,355.0 745.7,238.0" fill="#000000" opacity="0.30"/>
+    <polygon points="894.6,166.0 905.0,172.0 905.0,92.0 894.6,86.0" fill="#3E372F"/><polygon points="915.4,166.0 905.0,172.0 905.0,92.0 915.4,86.0" fill="#342E28"/><polygon points="905.0,80.0 915.4,86.0 905.0,92.0 894.6,86.0" fill="#4B4238"/>
+    <polygon points="1060.9,262.0 1071.3,268.0 1071.3,188.0 1060.9,182.0" fill="#3E372F"/><polygon points="1081.7,262.0 1071.3,268.0 1071.3,188.0 1081.7,182.0" fill="#342E28"/><polygon points="1071.3,176.0 1081.7,182.0 1071.3,188.0 1060.9,182.0" fill="#4B4238"/>
+    <polygon points="771.6,237.0 782.0,243.0 782.0,163.0 771.6,157.0" fill="#3E372F"/><polygon points="792.4,237.0 782.0,243.0 782.0,163.0 792.4,157.0" fill="#342E28"/><polygon points="782.0,151.0 792.4,157.0 782.0,163.0 771.6,157.0" fill="#4B4238"/>
+    <polygon points="937.9,333.0 948.3,339.0 948.3,259.0 937.9,253.0" fill="#3E372F"/><polygon points="958.7,333.0 948.3,339.0 948.3,259.0 958.7,253.0" fill="#342E28"/><polygon points="948.3,247.0 958.7,253.0 948.3,259.0 937.9,253.0" fill="#4B4238"/>
+    <polygon points="757.8,157.0 948.3,267.0 948.3,253.0 757.8,143.0" fill="#5A4F43"/><polygon points="1095.5,182.0 948.3,267.0 948.3,253.0 1095.5,168.0" fill="#4B4238"/><polygon points="905.0,58.0 1095.5,168.0 948.3,253.0 757.8,143.0" fill="#6E6253"/>
+    <polygon points="984.7,162.0 1031.4,189.0 1031.4,177.0 984.7,150.0" fill="#4D5A67"/><polygon points="1066.1,169.0 1031.4,189.0 1031.4,177.0 1066.1,157.0" fill="#404B56"/><polygon points="1019.3,130.0 1066.1,157.0 1031.4,177.0 984.7,150.0" fill="#5D6B79"/>
+    <polygon points="988.1,150.0 1031.4,175.0 1031.4,165.0 988.1,140.0" fill="#7A593D"/><polygon points="1062.6,157.0 1031.4,175.0 1031.4,165.0 1062.6,147.0" fill="#664A33"/><polygon points="1019.3,122.0 1062.6,147.0 1031.4,165.0 988.1,140.0" fill="#8F6A4A"/>
+    <polygon points="984.7,139.0 1029.7,165.0 1029.7,154.0 984.7,128.0" fill="#646D5A"/><polygon points="1064.3,145.0 1029.7,165.0 1029.7,154.0 1064.3,134.0" fill="#545C4B"/><polygon points="1019.3,108.0 1064.3,134.0 1029.7,154.0 984.7,128.0" fill="#77816B"/>
+    <polygon points="839.2,136.0 918.9,182.0 918.9,177.0 839.2,131.0" fill="#727980"/><polygon points="974.3,150.0 918.9,182.0 918.9,177.0 974.3,145.0" fill="#5F656B"/><polygon points="894.6,99.0 974.3,145.0 918.9,177.0 839.2,131.0" fill="#8A9198"/>
+    <polygon points="894.6,99.0 974.3,145.0 979.5,78.0 899.8,32.0" fill="#5F656B"/>
+    <polygon points="895.5,97.5 971.7,141.5 976.4,79.8 900.2,35.8" fill="#151A1F" stroke="#0E1215" stroke-width="1"/>
+    <line x1="905.5" y1="50.4" x2="934.4" y2="67.1" stroke="#7F92A3" stroke-width="3" stroke-linecap="round"/>
+    <line x1="908.0" y1="59.6" x2="949.9" y2="83.8" stroke="#A8916F" stroke-width="3" stroke-linecap="round"/>
+    <line x1="907.4" y1="67.0" x2="930.2" y2="80.2" stroke="#7B8D74" stroke-width="3" stroke-linecap="round"/>
+    <line x1="912.9" y1="77.9" x2="949.5" y2="99.0" stroke="#5E7080" stroke-width="3" stroke-linecap="round"/>
+    <line x1="906.2" y1="81.8" x2="926.1" y2="93.2" stroke="#A8916F" stroke-width="3" stroke-linecap="round"/>
+    <line x1="902.6" y1="87.4" x2="934.6" y2="105.9" stroke="#7F92A3" stroke-width="3" stroke-linecap="round"/>
+    <polygon points="896.3,107.8 958.7,143.8 936.2,156.8 873.8,120.8" fill="#727980" opacity="0.55"/>
+    <path d="M805.0,114.0 L805.0,136.0 A13.4,7.7 0 0 0 831.8,136.0 L831.8,114.0 Z" fill="#A39B8E"/><ellipse cx="818.4" cy="114.0" rx="13.4" ry="7.7" fill="#BDB5A8"/><ellipse cx="818.4" cy="115.5" rx="10.5" ry="5.4" fill="#4A3324"/>
+    <path d="M830.8,120.0 q10,2 9,10 q-1,8 -10,8" fill="none" stroke="#A39B8E" stroke-width="4" stroke-linecap="round"/>
+    <polygon points="925.8,214.0 948.3,227.0 948.3,205.0 925.8,192.0" fill="#7A5038"/><polygon points="970.8,214.0 948.3,227.0 948.3,205.0 970.8,192.0" fill="#66432F"/><polygon points="948.3,179.0 970.8,192.0 948.3,205.0 925.8,192.0" fill="#8E5F43"/>
+    <ellipse cx="934.3" cy="174.0" rx="7" ry="16" fill="#6A7860" transform="rotate(-35 934.3 174.0)"/>
+    <ellipse cx="960.3" cy="172.0" rx="7" ry="16" fill="#57644E" transform="rotate(30 960.3 172.0)"/>
+    <ellipse cx="948.3" cy="162.0" rx="7" ry="16" fill="#6A7860" transform="rotate(0 948.3 162.0)"/>
+    <ellipse cx="926.3" cy="186.0" rx="7" ry="16" fill="#57644E" transform="rotate(-60 926.3 186.0)"/>
+    <ellipse cx="968.3" cy="186.0" rx="7" ry="16" fill="#6A7860" transform="rotate(60 968.3 186.0)"/>
+  </g>
+</svg>

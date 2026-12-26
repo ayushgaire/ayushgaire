@@ -1,38 +1,26 @@
-![Ayush Gaire — Full-stack web developer](assets/header.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Ayush Gaire. I build web apps for real people with real problems." src="assets/header-light.svg" width="100%">
+</picture>
 
-# Hi 👋, I'm Ayush Gaire
+<br>
 
-### Full-stack web developer building with Next.js + Supabase
+I'm a computer science student at Southwest Minnesota State University and a co-founder of Codyza, a developer community. I also work as a software engineer intern at the YMCA in Marshall, where I build web pages and internal tools and turn slow manual work into something automatic.
 
-I'm pursuing a **B.S. in Computer Science at Southwest Minnesota State University**. I build web applications with TypeScript, React, Next.js, and Supabase.
+Most of what I make is for people outside tech: a restaurant that needs a menu its guests can read, travelers planning a trip, families checking flood alerts.
 
-**Open to internships and co-op opportunities.**
+### Things I've worked on
 
-[GitHub](https://github.com/ayushgaire) · [Email me](mailto:ayush.gaire@my.smsu.edu) · [Explore my repositories](https://github.com/ayushgaire?tab=repositories)
+| Project | What it is | My part |
+| --- | --- | --- |
+| [Nepal Disaster](https://www.nepaldisaster.com/) | Disaster information for Nepal with live data, flood alerts and a bilingual interface | Helped shape the live data pipeline, the flood alerts and the bilingual interface |
+| [Namaste Kalika](https://www.namastekalika.com/) | Website for an Indian restaurant with two branches in Japan, in Japanese and English | Design, build and upkeep |
+| [NepalBuddy](https://nepalbuddy.com/) | A trip guide for Nepal: treks, temples, stays, permits and routes in one place | Building it ([code](https://github.com/ayushgaire/nepalbuddy)) |
 
-## Featured project
+### What I use
 
-### Nepal Disaster
+TypeScript, JavaScript, React and Next.js on the front end. Supabase and PostgreSQL for data. HTML and CSS when plain is enough.
 
-A disaster-information platform for Nepal with live data, flood alerts, and a bilingual interface.
+### Say hello
 
-**My contribution:** As a software engineer and founder of **Codyza**, a developer-collaboration community, I helped shape the live-data pipeline, flood-alert system, and bilingual interface—focused on delivering usable software that helps people access information when it matters most.
-
-[Visit Nepal Disaster](https://www.nepaldisaster.com/) · [My portfolio](https://ayushgaire.com/)
-
-## Languages and tools
-
-| Area | Technologies |
-| --- | --- |
-| Languages | TypeScript, JavaScript, HTML, CSS |
-| Frontend | Next.js, React |
-| Backend & data | Supabase, PostgreSQL |
-
-## More of my work
-
-- [Namaste Kalika](https://www.namastekalika.com/)
-- [The Basic Game](https://github.com/ayushgaire/thebasicgame)
-
-## Let's connect
-
-Interested in my work or have an internship opportunity? Reach me at **[ayush.gaire@my.smsu.edu](mailto:ayush.gaire@my.smsu.edu)**.
+I'm open to internships and co-op roles. Email me at [ayush.gaire@my.smsu.edu](mailto:ayush.gaire@my.smsu.edu) or see more of my work at [ayushgaire.com](https://ayushgaire.com/).
