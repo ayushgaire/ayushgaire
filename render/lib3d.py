@@ -1,7 +1,7 @@
 """Small helpers to build meshes (as PLY) and render them with Mitsuba 3."""
 import numpy as np, os, struct
 
-OUT = os.environ.get("R3_TMP", "/tmp/r3/meshes")
+OUT = os.environ.get("R3_TMP", "/tmp/r7/meshes")
 os.makedirs(OUT, exist_ok=True)
 _counter = [0]
 
