@@ -16,7 +16,7 @@ I grew up in Nepal, went to high school in Kagoshima, Japan, where I raced canoe
 
 ## What I've built
 
-<a href="https://www.nepalbuddy.com/"><img align="right" width="390" src="./assets/projects/nepalbuddy.jpg" alt="NepalBuddy's home page, Explore Nepal. Plan everything., on a laptop" /></a>
+<a href="https://www.nepalbuddy.com/"><img align="right" width="44%" src="./assets/projects/nepalbuddy.jpg" alt="NepalBuddy's home page, Explore Nepal. Plan everything., on a laptop" /></a>
 
 ### [NepalBuddy](https://www.nepalbuddy.com/)
 
@@ -26,7 +26,7 @@ A Nepal trip planner with places, multi-day journeys on a map, flights, stays an
 
 <br clear="both">
 
-<a href="https://www.namastekalika.com/"><img align="right" width="390" src="./assets/projects/namaste-kalika.jpg" alt="Namaste Kalika's Miyazaki page in Japanese on a phone, next to a copper curry bowl" /></a>
+<a href="https://www.namastekalika.com/"><img align="right" width="44%" src="./assets/projects/namaste-kalika.jpg" alt="Namaste Kalika's Miyazaki page in Japanese on a phone, next to a copper curry bowl" /></a>
 
 ### [Namaste Kalika](https://www.namastekalika.com/)
 
@@ -36,7 +36,7 @@ A Japanese and English site for an Indian restaurant with branches in Miyazaki a
 
 <br clear="both">
 
-<a href="https://github.com/rayamajhianirudra-droid/KnowYourFinance/pulls?q=is%3Apr+author%3Aayushgaire+is%3Amerged"><img align="right" width="390" src="./assets/projects/know-your-finance.jpg" alt="A printed bank statement with the header cells Posted Date, Description, Debit and Credit highlighted" /></a>
+<a href="https://github.com/rayamajhianirudra-droid/KnowYourFinance/pulls?q=is%3Apr+author%3Aayushgaire+is%3Amerged"><img align="right" width="44%" src="./assets/projects/know-your-finance.jpg" alt="A printed bank statement with the header cells Posted Date, Description, Debit and Credit highlighted" /></a>
 
 ### [Know Your Finance](https://github.com/rayamajhianirudra-droid/KnowYourFinance) (team project)
 
